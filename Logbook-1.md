@@ -1,12 +1,12 @@
 # CO550 LogBook 1 (20%)
 
 ## Question 1 (12 marks) – Explain Git
-### 1. What is it?
-### 2. What is commit, push and pull
-### 3. What is clone
-### 4. What is branching
-### 5. What is a pull request
-### 6. What is an Issue
+1. What is it?
+2. What is commit, push and pull
+3. What is clone
+4. What is branching
+5. What is a pull request
+6. What is an Issue
 
 1-Git is a Version Control system that tracks changes in the source code to allow multiple developers to work together.
 2-Commit is a snapshot of the source code at a particular time. Push is pushing all local commits into the remote repository. Pull is pulling down code from the remote repository to the local machine.
@@ -20,12 +20,12 @@
 According to imperva (no date), “minification is the process of minimizing code and markup in web pages and script files”. It is used to reduce website loading times and bandwidth usage, which significantly improves website speed and accessibility.
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
-#Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
+Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
 Bootstrap is a “free, open source front-end development framework for the creation of websites and web apps”. It is designed to “enable responsive development of mobile-first websites” and it provides collections of syntax for template designs. “It makes responsive web design a reality because it makes possible for a web page or app to detect the visitor's screen size and orientation and automatically adapt the display accordingly". It uses a 12 column grid system to adapt content based on screen size (Zola, 2022). 
 
 ## Question 4 (2 mark) – User Registration and Login
-#Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
+Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
 Identity Framework already exists for user registration and login purposes, which can be used instead of building a new system. In addition, Identity can support external login providers like Google, Facebook…
 
@@ -37,14 +37,14 @@ Identity Framework already exists for user registration and login purposes, whic
 }
 ```
 
-> The question mark after a variable means that parameter can be of nullable type, allowing the passing of a null id.
+The question mark after a variable means that parameter can be of nullable type, allowing the passing of a null id.
 
 ## Question 6 (8 marks) – demonstrate your understanding of the following concepts
 
-# 1. MVC design pattern and the different roles of Models, Views, and Controllers. 
-# 2. Razor syntax, Using C# mixed with html in your Views/Pages?
-# 3. The MVVM design pattern used by Razor Pages
-# 4. Explain Dependancy Injection
+1. MVC design pattern and the different roles of Models, Views, and Controllers. 
+2. Razor syntax, Using C# mixed with html in your Views/Pages?
+3. The MVVM design pattern used by Razor Pages
+4. Explain Dependancy Injection
 
 1-MVC is a pattern “used to implement user interfaces, data, and controlling logic. It emphasizes a separation between the software's business logic and display”. The role of model is to define what data the app should contain. View role is to define how the app's data should be displayed. The controller “contains logic that updates the model and/or view in response to input from the users of the app” (MDN, 2022).
 
