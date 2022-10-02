@@ -1,12 +1,12 @@
 # CO550 LogBook 1 (20%)
 
 ## Question 1 (12 marks) – Explain Git
-# 1. What is it?
-# 2. What is commit, push and pull
-# 3. What is clone
-# 4. What is branching
-# 5. What is a pull request
-# 6. What is an Issue
+### 1. What is it?
+### 2. What is commit, push and pull
+### 3. What is clone
+### 4. What is branching
+### 5. What is a pull request
+### 6. What is an Issue
 
 1-Git is a Version Control system that tracks changes in the source code to allow multiple developers to work together.
 2-Commit is a snapshot of the source code at a particular time. Push is pushing all local commits into the remote repository. Pull is pulling down code from the remote repository to the local machine.
