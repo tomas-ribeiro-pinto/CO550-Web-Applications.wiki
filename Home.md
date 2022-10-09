@@ -1,5 +1,7 @@
 Welcome to the CO550-Web-Applications wiki!
 
-Logbook 1 (https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/wiki/Logbook-1)
+## Logbooks
 
-Logbook 2 (https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/wiki/Logbook-2)
+[Logbook 1](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/wiki/Logbook-1)
+
+[Logbook 2](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/wiki/Logbook-2)
