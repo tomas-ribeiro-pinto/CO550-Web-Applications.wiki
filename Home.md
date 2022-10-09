@@ -1,4 +1,4 @@
-Welcome to the CO550-Web-Applications wiki!
+Welcome to Tomás Pinto - CO550-Web-Applications wiki!
 
 ## Logbooks
 
