@@ -8,7 +8,7 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 
 [GitHub code](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/CurrencyConverter)
-[Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/CurrencyConverter/task1.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/CurrencyConverter/task1.png)
 
 
 ## Task 2 (4 marks)
@@ -16,7 +16,7 @@ is entered.
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
 [GitHub code](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/CurrencyConverter)
-[Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/CurrencyConverter/task2.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/CurrencyConverter/task2.png)
 
 ## Question 3 (2 marks)
 
