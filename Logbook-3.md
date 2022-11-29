@@ -89,9 +89,9 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-- Database First approach uses an already existing database to generate data model.
+@@ Database First approach uses an already existing database to generate data model.
 In Model First, Entity Framework generates the data definition language to create the database.
-In Code First approach, the programmer relies on code without using the designer in Entity Framework.
+In Code First approach, the programmer relies on code without using the designer in Entity Framework. @@
 
 ## Question 7 (2 mark): 
 
