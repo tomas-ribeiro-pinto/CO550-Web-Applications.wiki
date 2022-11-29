@@ -16,7 +16,11 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [Razor Pages Movies Project](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/RazorPagesMovies)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_1.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_2.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_3.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_4.png)
 
  
 ## Task 2 MVC Movies (8 Marks)
@@ -34,7 +38,10 @@ Provide suitable evidence in the form of screenshots that you have:
 Screenshot your code and working UI where appropriate
 
 [MVC Movies Project](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/MvcMovie)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task2_1.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task2_2.png)
+
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
@@ -53,7 +60,8 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [Razor Pages Contoso University Project](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/ContosoUniversityRazor)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task3_1.png)
 
 ## Task 4 MVC Contoso (10 marks)
 
@@ -72,7 +80,11 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [MVC Contoso University Project](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/ContosoUniversityMVC)
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task4_1.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task4_2.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task4_3.png)
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task4_4.png)
 
 ## Question 5 (1 mark)
 
