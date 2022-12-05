@@ -1,4 +1,4 @@
-Welcome to CO550 - Web Applications Repository.
+Welcome to CO550 - Web Applications Repository!
 All of the projects developed for the logbooks can be found on the code section.
 
 - Student Name: Tomás Pinto
