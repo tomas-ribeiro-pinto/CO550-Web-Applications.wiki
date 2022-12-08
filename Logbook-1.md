@@ -8,12 +8,12 @@
 5. What is a pull request
 6. What is an Issue
 
-1-Git is a Version Control system that tracks changes in the source code to allow multiple developers to work together.
-2-Commit is a snapshot of the source code at a particular time. Push is pushing all local commits into the remote repository. Pull is pulling down code from the remote repository to the local machine.
-3-Cloning is to copy and point an existing repository at another location.
-4-Branching is used to point changes in code. It allows to work on a feature without making changes directly to the master (main code base) branch.
-5-A pull request tells others about changes that were made and pushed to a branch in a repository.
-6-An issue is used to track ideas, feedback, tasks, or bugs that need fixing.
+1. Git is a Version Control system that tracks changes in the source code to allow multiple developers to work together.
+2. Commit is a snapshot of the source code at a particular time. Push is pushing all local commits into the remote repository. Pull is pulling down code from the remote repository to the local machine.
+3. Cloning is to copy and point an existing repository at another location.
+4. Branching is used to point changes in code. It allows to work on a feature without making changes directly to the master (main code base) branch.
+5. A pull request tells others about changes that were made and pushed to a branch in a repository.
+6. An issue is used to track ideas, feedback, tasks, or bugs that need fixing.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
