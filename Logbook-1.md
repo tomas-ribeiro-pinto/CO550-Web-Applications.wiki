@@ -18,7 +18,7 @@
 
 5- A pull request tells others about changes that were made and pushed to a branch in a repository.
 
-6. An issue is used to track ideas, feedback, tasks, or bugs that need fixing.
+6- An issue is used to track ideas, feedback, tasks, or bugs that need fixing.
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
