@@ -20,7 +20,6 @@ Screenshot your code and working UI where appropriate
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_1.png)
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_2.png)
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_3.png)
-![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_4.png)
 
  
 ## Task 2 MVC Movies (8 Marks)
@@ -39,6 +38,7 @@ Screenshot your code and working UI where appropriate
 
 [MVC Movies Project](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/MvcMovie)
 
+![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task1_4.png)
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task2_1.png)
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%203/Task2_2.png)
 
