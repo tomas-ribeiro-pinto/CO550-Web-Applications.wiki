@@ -36,7 +36,7 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[Razor Pages Movies Project](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/RazorPagesMovies)
+[Razor Pages Contoso Project](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/tree/main/ContosoUniversityRazor)
 
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%204/Task4_1.png)
 ![Screenshot](https://github.com/tomas-ribeiro-pinto/CO550-Web-Applications/blob/main/Images/Logbook%204/Task4_2.png)
